@@ -1,7 +1,7 @@
 # Nextflow pipeline working directory and cache
 .nextflow/
 **/work/
-
+KOfam/
 
 # Temporary files and intermediate data
 tmp/
