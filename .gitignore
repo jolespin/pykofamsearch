@@ -2,6 +2,7 @@
 .nextflow/
 **/work/
 KOfam/
+pykofamsearch.egg-info/
 
 # Temporary files and intermediate data
 tmp/
