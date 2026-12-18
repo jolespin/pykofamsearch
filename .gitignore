@@ -1,7 +1,8 @@
 # Nextflow pipeline working directory and cache
 .nextflow/
 **/work/
-
+KOfam/
+pykofamsearch.egg-info/
 
 # Temporary files and intermediate data
 tmp/

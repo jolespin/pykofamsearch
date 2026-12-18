@@ -7,6 +7,7 @@ from pyhmmer.plan7 import HMMFile
 from pyhmmer.easel import SequenceFile, TextSequence, Alphabet
 from pyhmmer import hmmsearch
 from . import __version__
+from .serialize_kofam_models import parse_enzyme_commission_from_definition
 
 # from pandas import notnull
 
@@ -163,6 +164,10 @@ def main(args=None):
                             v = None
                         ko_to_data[id_ko][id_field] = v
                 
+        # Add enzyme commission
+        for id_ko in ko_to_data:
+            ko_to_data[id_ko]["enzyme_commission"] = parse_enzyme_commission_from_definition(ko_to_data[id_ko]["definition"])
+
         # Load HMMs
         name_to_hmm = dict()
         missing_kos = set()
